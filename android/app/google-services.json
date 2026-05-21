@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946620236327",
+    "project_id": "soko-6d033",
+    "storage_bucket": "soko-6d033.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946620236327:android:429b2532ca6628040e8402",
+        "android_client_info": {
+          "package_name": "com.example.mon_ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI3sGwefS29xx8GYg_slbG-XRx1FScG2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
