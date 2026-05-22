@@ -6,7 +6,7 @@ import 'package:provider/provider.dart';
 import '../models/product_model.dart';
 import '../providers/cart_provider.dart';
 import '../providers/auth_provider.dart';
-import '../models/cart_item.dart';
+// import '../models/cart_item.dart';
 import '../providers/wishlist_provider.dart';
 import 'login_screen.dart';
 
